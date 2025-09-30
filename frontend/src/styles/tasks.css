@@ -1,0 +1,32 @@
+/* carousel container */
+.carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  width: 100%;
+}
+
+/* track that holds the items */
+.carousel-track {
+  display: flex;
+  justify-content: center;   /* center items */
+  transition: transform 300ms ease;
+  will-change: transform;
+}
+
+/* single carousel item */
+.carousel-item {
+  box-sizing: border-box;
+  padding: 0 0.5rem;         /* inner spacing instead of gap */
+}
+
+/* navigation controls */
+.carousel-controls {
+  position: relative;
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: space-between; /* spread to both sides */
+  padding: 0 1rem;
+}
